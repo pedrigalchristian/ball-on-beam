@@ -1,0 +1,10 @@
+# PlatformIO
+.pio/
+.vscode/
+# macOS
+.DS_Store
+# MATLAB/Simulink caches and autosaves (regenerated on open)
+*.slxc
+*.autosave
+*.asv
+slprj/
